@@ -1,0 +1,6 @@
+ERROR Tue Dec  1 21:25:05 2026: could not initialize GLFW
+
+ERROR Tue Dec  1 21:25:10 2026: could not initialize GLFW
+
+ERROR Tue Dec  1 21:31:06 2026: could not initialize GLFW
+
